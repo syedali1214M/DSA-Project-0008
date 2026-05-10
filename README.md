@@ -62,7 +62,6 @@ This system helps simulate blood bank operations using different Data Structures
 ---
 
 **Developed By**
-Your Name
+SYED MUHAMMAD ALI MURTAZA SHAH 
+L1F24BSSE0008
 
-**Purpose**
-This project is developed for learning and implementing Data Structures & Algorithms concepts in Java.
